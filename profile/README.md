@@ -44,3 +44,5 @@ Learn about access through [GitHub Sponsors](https://github.com/sponsors/mathphp
 ### Contribute
 
 Bug reports, focused pull requests, and documentation improvements are welcome. Please open issues in the relevant repository and include a small reproducible example when reporting unexpected behavior.
+
+[![advertisement](https://ads.servead.net/i/32c2600a-de8a-43d1-80b9-067ab734dc79.svg)](https://ads.servead.net/c/32c2600a-de8a-43d1-80b9-067ab734dc79)
