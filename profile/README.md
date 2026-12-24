@@ -7,6 +7,7 @@ MathPHP brings readable mathematical expressions to PHP applications. The open-s
 ### Get started
 
 ```sh
+composer config repositories.mathphp vcs https://github.com/mathphp/mathphp.git
 composer require mathphp/mathphp:^0.3
 ```
 
